@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Каталог книг{% endblock %}{% block content %}<h2>Каталог книг</h2>{% for book in books %}<p><a href="{% url 'book_detail' book.id %}">{{ book.title }} — {{ book.author }}</a></p>{% empty %}<p>Книг пока нет. Добавьте их через административную панель.</p>{% endfor %}{% endblock %}

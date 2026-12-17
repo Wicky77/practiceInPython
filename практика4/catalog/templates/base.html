@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><title>{% block title %}Практика Django{% endblock %}</title></head><body>
+<h1>Практика по шаблонам Django</h1>
+<nav><a href="{% url 'home' %}">Книги</a> | <a href="{% url 'dog_breeds' %}">Породы собак</a> | <a href="{% url 'pokemon_team' %}">Команда Pokémon</a> | <a href="{% url 'pokemon_battle' %}">Бой</a></nav><hr>
+{% for message in messages %}<p>{{ message }}</p>{% endfor %}
+{% block content %}{% endblock %}</body></html>

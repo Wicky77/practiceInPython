@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}{{ book.title }}{% endblock %}{% block content %}<h2>{{ book.title }}</h2><p>Автор: {{ book.author }}</p>{% if book.year %}<p>Год издания: {{ book.year }}</p>{% endif %}<p>Описание: {{ book.description|default:"Описание пока не добавлено." }}</p><a href="{% url 'home' %}">Назад</a>{% endblock %}
